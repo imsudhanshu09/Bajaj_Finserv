@@ -60,7 +60,7 @@ def main():
     # Initialize chat messages if not exists
     if "messages" not in st.session_state:
         st.session_state.messages = [
-            {"role": "assistant", "content": "Hi! I'm your travel assistant. Ask me about destinations or flight prices."}
+            {"role": "assistant","content": "Hi! I'm your travel assistant. Ask me about destinations or flight prices."}
         ]
 
     # Display chat messages
